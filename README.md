@@ -113,6 +113,7 @@
 | [0856-score-of-parentheses](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -150,6 +151,7 @@
 | [0412-fizz-buzz](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -182,6 +184,7 @@
 | [0054-spiral-matrix](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0289-game-of-life](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0289-game-of-life) |
 | [0412-fizz-buzz](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |

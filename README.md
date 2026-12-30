@@ -42,6 +42,7 @@
 | [0704-binary-search](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -69,6 +70,7 @@
 | [0567-permutation-in-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -110,6 +112,7 @@
 | [0678-valid-parenthesis-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -124,6 +127,7 @@
 | [0169-majority-element](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |

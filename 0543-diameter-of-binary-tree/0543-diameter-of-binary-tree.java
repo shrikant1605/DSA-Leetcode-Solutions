@@ -14,12 +14,13 @@
  * }
  */
 class Solution {
-    int diameter = 0;
+    int diameter;
     public int diameterOfBinaryTree(TreeNode root) {
-        if(root==null)return 0;
+        diameter = 0;
         height(root);
         return diameter;
     }
+
     int height(TreeNode root){
         if(root==null)return 0;
         int left = height(root.left);

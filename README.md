@@ -400,6 +400,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -482,4 +483,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

@@ -9,26 +9,12 @@
  */
 
 class Solution {
-    TreeNode result = null;
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        helper(root,p,q);
-        return result;
-    }
-    void helper(TreeNode root, TreeNode p, TreeNode q){
-        if(root == null)return;
-        if(root.val == p.val || root.val == q.val){
-            result = root;
-            return;
-        }
-        if(root.val<p.val && root.val<q.val){
-            helper(root.right,p,q);
-            return;
-        }
-        else if(root.val>p.val && root.val>q.val){
-            helper(root.left,p,q);
-            return;
-        }
-        result = root;
-        return;
+        if(root==null || root == p || root == q)return root;
+        TreeNode left = lowestCommonAncestor(root.left,p,q);
+        TreeNode right = lowestCommonAncestor(root.right,p,q);
+        if(left!=null && right!=null)return root;
+        if(left==null)return right;
+        return left;
     }
 }

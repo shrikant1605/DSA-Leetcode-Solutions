@@ -70,6 +70,7 @@
 | [0567-permutation-in-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
@@ -112,6 +113,7 @@
 | [0678-valid-parenthesis-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/shrikant1605/DSA-Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer

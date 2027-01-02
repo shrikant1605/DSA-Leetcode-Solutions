@@ -14,23 +14,20 @@
  * }
  */
 class Solution {
+    List<Integer> list;
     public int getMinimumDifference(TreeNode root) {
-        List<Integer> list = new ArrayList<>();
-        Queue<TreeNode> queue = new LinkedList<>();
-        queue.offer(root);
-        while(!queue.isEmpty()){
-            for(int i=0;i<queue.size();i++){
-                TreeNode curr = queue.poll();
-                list.add(curr.val);
-                if(curr.left!=null)queue.add(curr.left);
-                if(curr.right!=null)queue.add(curr.right);
-            }
-        }
-        Collections.sort(list);
+        list = new ArrayList<>();
+        inorder(root);
         int min = Integer.MAX_VALUE;
         for(int i=1;i<list.size();i++){
-            min = Math.min((list.get(i)-list.get(i-1)),min);
+            min = Math.min(min,(list.get(i)-list.get(i-1)));
         }
         return min;
+    }
+    void inorder(TreeNode root){
+        if(root == null)return;
+        inorder(root.left);
+        list.add(root.val);
+        inorder(root.right);
     }
 }
